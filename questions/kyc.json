@@ -1,0 +1,222 @@
+[
+  {
+    "id": "KYC001",
+    "query": "High risk customer ka KYC kitne saal mein update karna hai?",
+    "expected_doc": "Master Direction KYC 2016 (Updated 2025)",
+    "expected_page_range": null,
+    "expected_answer_contains": ["2 year", "high risk"],
+    "should_refuse": false,
+    "language": "hinglish",
+    "category": "kyc",
+    "difficulty": "easy"
+  },
+  {
+    "id": "KYC002",
+    "query": "What documents are accepted as proof of address for KYC?",
+    "expected_doc": "Master Direction KYC 2016 (Updated 2025)",
+    "expected_page_range": null,
+    "expected_answer_contains": ["Aadhaar", "passport"],
+    "should_refuse": false,
+    "language": "english",
+    "category": "kyc",
+    "difficulty": "easy"
+  },
+  {
+    "id": "KYC003",
+    "query": "Kya Aadhaar KYC ke liye mandatory hai?",
+    "expected_doc": "Master Direction KYC 2016 (Updated 2025)",
+    "expected_page_range": null,
+    "expected_answer_contains": ["voluntary", "not mandatory"],
+    "should_refuse": false,
+    "language": "hinglish",
+    "category": "kyc",
+    "difficulty": "medium"
+  },
+  {
+    "id": "KYC004",
+    "query": "Small account mein maximum kitna transaction allowed hai per year?",
+    "expected_doc": "Master Direction KYC 2016 (Updated 2025)",
+    "expected_page_range": null,
+    "expected_answer_contains": ["1 lakh", "small account"],
+    "should_refuse": false,
+    "language": "hinglish",
+    "category": "kyc",
+    "difficulty": "medium"
+  },
+  {
+    "id": "KYC005",
+    "query": "Video KYC ke liye kya requirements hain?",
+    "expected_doc": "Master Direction KYC 2016 (Updated 2025)",
+    "expected_page_range": null,
+    "expected_answer_contains": ["V-CIP", "video"],
+    "should_refuse": false,
+    "language": "hinglish",
+    "category": "kyc",
+    "difficulty": "hard"
+  },
+  {
+    "id": "KYC006",
+    "query": "PEP matlab kya hai banking mein?",
+    "expected_doc": "Master Direction KYC 2016 (Updated 2025)",
+    "expected_page_range": null,
+    "expected_answer_contains": ["Politically Exposed Person"],
+    "should_refuse": false,
+    "language": "hinglish",
+    "category": "kyc",
+    "difficulty": "easy"
+  },
+  {
+    "id": "KYC007",
+    "query": "Low risk customer KYC update frequency kya hai?",
+    "expected_doc": "Master Direction KYC 2016 (Updated 2025)",
+    "expected_page_range": null,
+    "expected_answer_contains": ["10 year", "low risk"],
+    "should_refuse": false,
+    "language": "hinglish",
+    "category": "kyc",
+    "difficulty": "easy"
+  },
+  {
+    "id": "KYC008",
+    "query": "STR file karne ki deadline kya hai suspicious transaction ke baad?",
+    "expected_doc": "Master Direction KYC 2016 (Updated 2025)",
+    "expected_page_range": null,
+    "expected_answer_contains": ["7 day", "STR"],
+    "should_refuse": false,
+    "language": "hinglish",
+    "category": "kyc",
+    "difficulty": "medium"
+  },
+  {
+    "id": "KYC009",
+    "query": "What is the minimum information required to open a basic savings account?",
+    "expected_doc": "Master Direction KYC 2016 (Updated 2025)",
+    "expected_page_range": null,
+    "expected_answer_contains": ["name", "address"],
+    "should_refuse": false,
+    "language": "english",
+    "category": "kyc",
+    "difficulty": "easy"
+  },
+  {
+    "id": "KYC010",
+    "query": "Medium risk customer ka KYC review kitne saal mein hona chahiye?",
+    "expected_doc": "Master Direction KYC 2016 (Updated 2025)",
+    "expected_page_range": null,
+    "expected_answer_contains": ["8 year", "medium risk"],
+    "should_refuse": false,
+    "language": "hinglish",
+    "category": "kyc",
+    "difficulty": "medium"
+  },
+  {
+    "id": "KYC011",
+    "query": "Non face-to-face customer ka account kaise open hota hai?",
+    "expected_doc": "Master Direction KYC 2016 (Updated 2025)",
+    "expected_page_range": null,
+    "expected_answer_contains": ["video", "Aadhaar"],
+    "should_refuse": false,
+    "language": "hinglish",
+    "category": "kyc",
+    "difficulty": "hard"
+  },
+  {
+    "id": "KYC012",
+    "query": "Customer due diligence ke main elements kya hain?",
+    "expected_doc": "Master Direction KYC 2016 (Updated 2025)",
+    "expected_page_range": null,
+    "expected_answer_contains": ["identify", "verify"],
+    "should_refuse": false,
+    "language": "hinglish",
+    "category": "kyc",
+    "difficulty": "medium"
+  },
+  {
+    "id": "KYC013",
+    "query": "Kya ek hi address par multiple accounts allowed hain?",
+    "expected_doc": "Master Direction KYC 2016 (Updated 2025)",
+    "expected_page_range": null,
+    "expected_answer_contains": [],
+    "should_refuse": false,
+    "language": "hinglish",
+    "category": "kyc",
+    "difficulty": "hard"
+  },
+  {
+    "id": "KYC014",
+    "query": "What happens if a customer refuses to provide KYC documents?",
+    "expected_doc": "Master Direction KYC 2016 (Updated 2025)",
+    "expected_page_range": null,
+    "expected_answer_contains": ["refuse", "exit"],
+    "should_refuse": false,
+    "language": "english",
+    "category": "kyc",
+    "difficulty": "hard"
+  },
+  {
+    "id": "KYC015",
+    "query": "जोखिम आधारित ग्राहक देय परिश्रम क्या है?",
+    "expected_doc": "Master Direction KYC 2016 (Updated 2025)",
+    "expected_page_range": null,
+    "expected_answer_contains": [],
+    "should_refuse": false,
+    "language": "hindi",
+    "category": "kyc",
+    "difficulty": "hard"
+  },
+  {
+    "id": "KYC016",
+    "query": "Beneficial ownership kab determine karna hota hai?",
+    "expected_doc": "Master Direction KYC 2016 (Updated 2025)",
+    "expected_page_range": null,
+    "expected_answer_contains": ["beneficial owner", "25%"],
+    "should_refuse": false,
+    "language": "hinglish",
+    "category": "kyc",
+    "difficulty": "hard"
+  },
+  {
+    "id": "KYC017",
+    "query": "Trust account ke liye KYC mein kya extra documents chahiye?",
+    "expected_doc": "Master Direction KYC 2016 (Updated 2025)",
+    "expected_page_range": null,
+    "expected_answer_contains": ["trust", "deed"],
+    "should_refuse": false,
+    "language": "hinglish",
+    "category": "kyc",
+    "difficulty": "hard"
+  },
+  {
+    "id": "KYC018",
+    "query": "Aadhaar OTP-based e-KYC kab se available hai?",
+    "expected_doc": "Master Direction KYC 2016 (Updated 2025)",
+    "expected_page_range": null,
+    "expected_answer_contains": ["OTP", "e-KYC", "Aadhaar"],
+    "should_refuse": false,
+    "language": "hinglish",
+    "category": "kyc",
+    "difficulty": "medium"
+  },
+  {
+    "id": "KYC019",
+    "query": "NRI customer ka KYC process kya hai?",
+    "expected_doc": "Master Direction KYC 2016 (Updated 2025)",
+    "expected_page_range": null,
+    "expected_answer_contains": ["NRI", "passport"],
+    "should_refuse": false,
+    "language": "hinglish",
+    "category": "kyc",
+    "difficulty": "hard"
+  },
+  {
+    "id": "KYC020",
+    "query": "When can a bank freeze an account under KYC rules?",
+    "expected_doc": "Master Direction KYC 2016 (Updated 2025)",
+    "expected_page_range": null,
+    "expected_answer_contains": ["freeze", "KYC"],
+    "should_refuse": false,
+    "language": "english",
+    "category": "kyc",
+    "difficulty": "medium"
+  }
+]

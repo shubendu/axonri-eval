@@ -1,0 +1,222 @@
+[
+  {
+    "id": "CF001",
+    "query": "UCB ke liye single borrower loan limit kya hai?",
+    "expected_doc": "UCB Credit Facilities Directions 2025",
+    "expected_page_range": [10, 20],
+    "expected_answer_contains": ["15%", "capital funds"],
+    "should_refuse": false,
+    "language": "hinglish",
+    "category": "credit",
+    "difficulty": "medium"
+  },
+  {
+    "id": "CF002",
+    "query": "What is the maximum loan a UCB can give to a single borrower?",
+    "expected_doc": "UCB Credit Facilities Directions 2025",
+    "expected_page_range": [10, 20],
+    "expected_answer_contains": ["15%", "capital funds"],
+    "should_refuse": false,
+    "language": "english",
+    "category": "credit",
+    "difficulty": "medium"
+  },
+  {
+    "id": "CF003",
+    "query": "EMI default hone par penalty kya lagti hai?",
+    "expected_doc": "UCB Credit Facilities Directions 2025",
+    "expected_page_range": null,
+    "expected_answer_contains": ["penal", "interest"],
+    "should_refuse": false,
+    "language": "hinglish",
+    "category": "credit",
+    "difficulty": "easy"
+  },
+  {
+    "id": "CF004",
+    "query": "Priority sector mein agriculture ka limit kya hai UCB ke liye?",
+    "expected_doc": "UCB Credit Facilities Directions 2025",
+    "expected_page_range": null,
+    "expected_answer_contains": ["40%", "priority"],
+    "should_refuse": false,
+    "language": "hinglish",
+    "category": "credit",
+    "difficulty": "medium"
+  },
+  {
+    "id": "CF005",
+    "query": "Unsecured loan ki limit kya hai cooperative bank mein?",
+    "expected_doc": "UCB Credit Facilities Directions 2025",
+    "expected_page_range": null,
+    "expected_answer_contains": ["unsecured"],
+    "should_refuse": false,
+    "language": "hinglish",
+    "category": "credit",
+    "difficulty": "medium"
+  },
+  {
+    "id": "CF006",
+    "query": "Can a UCB give a loan to its own director?",
+    "expected_doc": "UCB Credit Facilities Directions 2025",
+    "expected_page_range": null,
+    "expected_answer_contains": ["director", "loan"],
+    "should_refuse": false,
+    "language": "english",
+    "category": "credit",
+    "difficulty": "hard"
+  },
+  {
+    "id": "CF007",
+    "query": "Gold loan ke liye LTV ratio kya hai?",
+    "expected_doc": "UCB Credit Facilities Directions 2025",
+    "expected_page_range": null,
+    "expected_answer_contains": ["75%", "gold"],
+    "should_refuse": false,
+    "language": "hinglish",
+    "category": "credit",
+    "difficulty": "easy"
+  },
+  {
+    "id": "CF008",
+    "query": "Real estate sector mein UCB ki exposure limit kya hai?",
+    "expected_doc": "UCB Credit Facilities Directions 2025",
+    "expected_page_range": null,
+    "expected_answer_contains": ["real estate", "exposure"],
+    "should_refuse": false,
+    "language": "hinglish",
+    "category": "credit",
+    "difficulty": "hard"
+  },
+  {
+    "id": "CF009",
+    "query": "UCB group borrower limit kya hoti hai?",
+    "expected_doc": "UCB Credit Facilities Directions 2025",
+    "expected_page_range": null,
+    "expected_answer_contains": ["group", "limit"],
+    "should_refuse": false,
+    "language": "hinglish",
+    "category": "credit",
+    "difficulty": "hard"
+  },
+  {
+    "id": "CF010",
+    "query": "Loan review karne ka minimum frequency kya hai?",
+    "expected_doc": "UCB Credit Facilities Directions 2025",
+    "expected_page_range": null,
+    "expected_answer_contains": ["review", "annual"],
+    "should_refuse": false,
+    "language": "hinglish",
+    "category": "credit",
+    "difficulty": "medium"
+  },
+  {
+    "id": "CF011",
+    "query": "Housing loan ke liye kya limit hai UCB mein?",
+    "expected_doc": "UCB Credit Facilities Directions 2025",
+    "expected_page_range": null,
+    "expected_answer_contains": ["housing", "loan"],
+    "should_refuse": false,
+    "language": "hinglish",
+    "category": "credit",
+    "difficulty": "easy"
+  },
+  {
+    "id": "CF012",
+    "query": "UCB vehicle loan pe kya restrictions hain?",
+    "expected_doc": "UCB Credit Facilities Directions 2025",
+    "expected_page_range": null,
+    "expected_answer_contains": ["vehicle"],
+    "should_refuse": false,
+    "language": "hinglish",
+    "category": "credit",
+    "difficulty": "medium"
+  },
+  {
+    "id": "CF013",
+    "query": "What is the maximum tenure for a UCB personal loan?",
+    "expected_doc": "UCB Credit Facilities Directions 2025",
+    "expected_page_range": null,
+    "expected_answer_contains": ["tenure", "personal"],
+    "should_refuse": false,
+    "language": "english",
+    "category": "credit",
+    "difficulty": "medium"
+  },
+  {
+    "id": "CF014",
+    "query": "क्या शहरी सहकारी बैंक मांग ऋण दे सकते हैं?",
+    "expected_doc": "UCB Credit Facilities Directions 2025",
+    "expected_page_range": null,
+    "expected_answer_contains": [],
+    "should_refuse": false,
+    "language": "hindi",
+    "category": "credit",
+    "difficulty": "hard"
+  },
+  {
+    "id": "CF015",
+    "query": "Margin requirements for loans against shares kya hai UCB mein?",
+    "expected_doc": "UCB Credit Facilities Directions 2025",
+    "expected_page_range": null,
+    "expected_answer_contains": ["margin", "shares"],
+    "should_refuse": false,
+    "language": "english",
+    "category": "credit",
+    "difficulty": "hard"
+  },
+  {
+    "id": "CF016",
+    "query": "UCB agricultural loan ke liye koi special provision hai kya?",
+    "expected_doc": "UCB Credit Facilities Directions 2025",
+    "expected_page_range": null,
+    "expected_answer_contains": ["agricultural", "loan"],
+    "should_refuse": false,
+    "language": "hinglish",
+    "category": "credit",
+    "difficulty": "medium"
+  },
+  {
+    "id": "CF017",
+    "query": "Is there a restriction on lending to non-members in UCB?",
+    "expected_doc": "UCB Credit Facilities Directions 2025",
+    "expected_page_range": null,
+    "expected_answer_contains": ["non-member", "member"],
+    "should_refuse": false,
+    "language": "english",
+    "category": "credit",
+    "difficulty": "hard"
+  },
+  {
+    "id": "CF018",
+    "query": "UCB mein overdraft facility ki limit kya hai?",
+    "expected_doc": "UCB Credit Facilities Directions 2025",
+    "expected_page_range": null,
+    "expected_answer_contains": ["overdraft"],
+    "should_refuse": false,
+    "language": "hinglish",
+    "category": "credit",
+    "difficulty": "medium"
+  },
+  {
+    "id": "CF019",
+    "query": "Pledge of gold ornaments ke liye UCB ke kya norms hain?",
+    "expected_doc": "UCB Credit Facilities Directions 2025",
+    "expected_page_range": null,
+    "expected_answer_contains": ["gold", "pledge"],
+    "should_refuse": false,
+    "language": "hinglish",
+    "category": "credit",
+    "difficulty": "easy"
+  },
+  {
+    "id": "CF020",
+    "query": "Kya UCB apne members ko guarantee de sakta hai?",
+    "expected_doc": "UCB Credit Facilities Directions 2025",
+    "expected_page_range": null,
+    "expected_answer_contains": ["guarantee"],
+    "should_refuse": false,
+    "language": "hinglish",
+    "category": "credit",
+    "difficulty": "hard"
+  }
+]

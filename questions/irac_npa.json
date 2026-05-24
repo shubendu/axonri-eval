@@ -1,0 +1,222 @@
+[
+  {
+    "id": "IRAC001",
+    "query": "NPA kab banta hai — kitne din overdue hone par?",
+    "expected_doc": "IRAC Master Circular NPA Classification",
+    "expected_page_range": null,
+    "expected_answer_contains": ["90 day", "overdue"],
+    "should_refuse": false,
+    "language": "hinglish",
+    "category": "npa",
+    "difficulty": "easy"
+  },
+  {
+    "id": "IRAC002",
+    "query": "Substandard asset ki definition kya hai?",
+    "expected_doc": "IRAC Master Circular NPA Classification",
+    "expected_page_range": null,
+    "expected_answer_contains": ["substandard", "12 month"],
+    "should_refuse": false,
+    "language": "hinglish",
+    "category": "npa",
+    "difficulty": "medium"
+  },
+  {
+    "id": "IRAC003",
+    "query": "Doubtful asset ke liye provisioning kitna karna hai?",
+    "expected_doc": "IRAC Master Circular NPA Classification",
+    "expected_page_range": null,
+    "expected_answer_contains": ["doubtful", "provision"],
+    "should_refuse": false,
+    "language": "hinglish",
+    "category": "npa",
+    "difficulty": "hard"
+  },
+  {
+    "id": "IRAC004",
+    "query": "Loss asset kya hota hai aur iska provisioning kya hai?",
+    "expected_doc": "IRAC Master Circular NPA Classification",
+    "expected_page_range": null,
+    "expected_answer_contains": ["loss asset", "100%"],
+    "should_refuse": false,
+    "language": "hinglish",
+    "category": "npa",
+    "difficulty": "medium"
+  },
+  {
+    "id": "IRAC005",
+    "query": "Agricultural loan NPA kab consider hota hai?",
+    "expected_doc": "IRAC Master Circular NPA Classification",
+    "expected_page_range": null,
+    "expected_answer_contains": ["crop season", "agricultural"],
+    "should_refuse": false,
+    "language": "hinglish",
+    "category": "npa",
+    "difficulty": "medium"
+  },
+  {
+    "id": "IRAC006",
+    "query": "Standard assets ke liye provisioning requirement kya hai?",
+    "expected_doc": "IRAC Master Circular NPA Classification",
+    "expected_page_range": null,
+    "expected_answer_contains": ["standard asset", "0.25%"],
+    "should_refuse": false,
+    "language": "hinglish",
+    "category": "npa",
+    "difficulty": "hard"
+  },
+  {
+    "id": "IRAC007",
+    "query": "Interest income NPA account par kab recognize hoti hai?",
+    "expected_doc": "IRAC Master Circular NPA Classification",
+    "expected_page_range": null,
+    "expected_answer_contains": ["cash basis", "NPA"],
+    "should_refuse": false,
+    "language": "hinglish",
+    "category": "npa",
+    "difficulty": "medium"
+  },
+  {
+    "id": "IRAC008",
+    "query": "What is the definition of an out-of-order account?",
+    "expected_doc": "IRAC Master Circular NPA Classification",
+    "expected_page_range": null,
+    "expected_answer_contains": ["out of order", "outstanding"],
+    "should_refuse": false,
+    "language": "english",
+    "category": "npa",
+    "difficulty": "hard"
+  },
+  {
+    "id": "IRAC009",
+    "query": "Restructured loan standard kab hota hai wapas?",
+    "expected_doc": "IRAC Master Circular NPA Classification",
+    "expected_page_range": null,
+    "expected_answer_contains": ["restructure", "satisfactory"],
+    "should_refuse": false,
+    "language": "hinglish",
+    "category": "npa",
+    "difficulty": "hard"
+  },
+  {
+    "id": "IRAC010",
+    "query": "Write-off karne ke baad bhi recovery possible hai kya?",
+    "expected_doc": "IRAC Master Circular NPA Classification",
+    "expected_page_range": null,
+    "expected_answer_contains": ["write off", "recovery"],
+    "should_refuse": false,
+    "language": "hinglish",
+    "category": "npa",
+    "difficulty": "medium"
+  },
+  {
+    "id": "IRAC011",
+    "query": "अनर्जक आस्तियों की पहचान कब की जाती है?",
+    "expected_doc": "IRAC Master Circular NPA Classification",
+    "expected_page_range": null,
+    "expected_answer_contains": [],
+    "should_refuse": false,
+    "language": "hindi",
+    "category": "npa",
+    "difficulty": "hard"
+  },
+  {
+    "id": "IRAC012",
+    "query": "Doubtful-1 aur Doubtful-2 mein kya difference hai provisioning mein?",
+    "expected_doc": "IRAC Master Circular NPA Classification",
+    "expected_page_range": null,
+    "expected_answer_contains": ["doubtful", "provision", "year"],
+    "should_refuse": false,
+    "language": "hinglish",
+    "category": "npa",
+    "difficulty": "hard"
+  },
+  {
+    "id": "IRAC013",
+    "query": "Working capital loan NPA kaise classify hota hai?",
+    "expected_doc": "IRAC Master Circular NPA Classification",
+    "expected_page_range": null,
+    "expected_answer_contains": ["working capital"],
+    "should_refuse": false,
+    "language": "hinglish",
+    "category": "npa",
+    "difficulty": "hard"
+  },
+  {
+    "id": "IRAC014",
+    "query": "Can a bank reverse NPA classification if dues are paid?",
+    "expected_doc": "IRAC Master Circular NPA Classification",
+    "expected_page_range": null,
+    "expected_answer_contains": ["upgrade", "dues"],
+    "should_refuse": false,
+    "language": "english",
+    "category": "npa",
+    "difficulty": "medium"
+  },
+  {
+    "id": "IRAC015",
+    "query": "Consortium lending mein NPA classification kaise hoti hai?",
+    "expected_doc": "IRAC Master Circular NPA Classification",
+    "expected_page_range": null,
+    "expected_answer_contains": ["consortium"],
+    "should_refuse": false,
+    "language": "hinglish",
+    "category": "npa",
+    "difficulty": "hard"
+  },
+  {
+    "id": "IRAC016",
+    "query": "Provisioning coverage ratio kya hona chahiye UCB ke liye?",
+    "expected_doc": "IRAC Master Circular NPA Classification",
+    "expected_page_range": null,
+    "expected_answer_contains": ["provisioning", "coverage"],
+    "should_refuse": false,
+    "language": "hinglish",
+    "category": "npa",
+    "difficulty": "hard"
+  },
+  {
+    "id": "IRAC017",
+    "query": "Gold loan NPA hone ki timeline kya hai?",
+    "expected_doc": "IRAC Master Circular NPA Classification",
+    "expected_page_range": null,
+    "expected_answer_contains": ["gold", "90"],
+    "should_refuse": false,
+    "language": "hinglish",
+    "category": "npa",
+    "difficulty": "medium"
+  },
+  {
+    "id": "IRAC018",
+    "query": "When is income recognition reversed for an NPA account?",
+    "expected_doc": "IRAC Master Circular NPA Classification",
+    "expected_page_range": null,
+    "expected_answer_contains": ["income recognition", "reversed"],
+    "should_refuse": false,
+    "language": "english",
+    "category": "npa",
+    "difficulty": "hard"
+  },
+  {
+    "id": "IRAC019",
+    "query": "NPA ke liye RBI ko report kab karni hoti hai?",
+    "expected_doc": "IRAC Master Circular NPA Classification",
+    "expected_page_range": null,
+    "expected_answer_contains": ["report", "RBI"],
+    "should_refuse": false,
+    "language": "hinglish",
+    "category": "npa",
+    "difficulty": "medium"
+  },
+  {
+    "id": "IRAC020",
+    "query": "Credit card dues NPA kab bante hain?",
+    "expected_doc": "IRAC Master Circular NPA Classification",
+    "expected_page_range": null,
+    "expected_answer_contains": ["credit card", "90"],
+    "should_refuse": false,
+    "language": "hinglish",
+    "category": "npa",
+    "difficulty": "medium"
+  }
+]

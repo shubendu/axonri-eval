@@ -1,0 +1,1083 @@
+{
+  "summary": {
+    "total_questions": 20,
+    "answerable_questions": 20,
+    "refusal_questions": 0,
+    "doc_citation_pct": 0.0,
+    "page_accuracy_pct": 0.0,
+    "page_questions_checked": 2,
+    "correct_refusal_pct": 0.0,
+    "per_document": {
+      "UCB Credit Facilities Directions 2025": {
+        "accuracy_pct": 0.0,
+        "correct": 0,
+        "total": 20
+      }
+    },
+    "per_category": {
+      "credit": {
+        "accuracy_pct": 0.0,
+        "correct": 0,
+        "total": 20
+      }
+    },
+    "per_difficulty": {
+      "easy": {
+        "accuracy_pct": 0.0,
+        "correct": 0,
+        "total": 4
+      },
+      "hard": {
+        "accuracy_pct": 0.0,
+        "correct": 0,
+        "total": 7
+      },
+      "medium": {
+        "accuracy_pct": 0.0,
+        "correct": 0,
+        "total": 9
+      }
+    },
+    "model": "qwen3-1.7b-q8-cpu",
+    "timestamp": "2026-05-24T20:45:02.095819",
+    "latency_p50_ms": 33515,
+    "latency_p90_ms": 58597,
+    "latency_max_ms": 60086,
+    "latency_min_ms": 4689,
+    "avg_timings": {
+      "retrieval_ms": 1575,
+      "llm_first_token_ms": 16098,
+      "llm_total_ms": 28463,
+      "ms_per_token": 353.8
+    }
+  },
+  "results": [
+    {
+      "id": "CF001",
+      "query": "UCB ke liye single borrower loan limit kya hai?",
+      "expected_doc": "UCB Credit Facilities Directions 2025",
+      "category": "credit",
+      "difficulty": "medium",
+      "language": "hinglish",
+      "should_refuse": false,
+      "answer": "<think>\n\n</think>\n\nYeh information mere paas available documents mein nahi hai. Kripya apne compliance officer se poochein.\n\n[Source: Ucb Prudential Norms On Capital Adequacy 2025, Page 7]",
+      "sources": [
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 87,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_85"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 43,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_42"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 28,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_27"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 27,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_26"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 7,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_6"
+        }
+      ],
+      "latency_ms": 6097,
+      "timings": {
+        "retrieval_ms": 790,
+        "llm_first_token_ms": 942,
+        "llm_total_ms": 5233,
+        "tokens_generated": 50,
+        "ms_per_token": 104.7,
+        "total_ms": 6024
+      },
+      "scores": {
+        "type": "answerable",
+        "doc_match": false,
+        "page_in_range": false,
+        "keyword_hits": 0,
+        "keyword_total": 2
+      }
+    },
+    {
+      "id": "CF002",
+      "query": "What is the maximum loan a UCB can give to a single borrower?",
+      "expected_doc": "UCB Credit Facilities Directions 2025",
+      "category": "credit",
+      "difficulty": "medium",
+      "language": "english",
+      "should_refuse": false,
+      "answer": "<think>\n\n</think>\n\nThe maximum loan a UCB can give to a single borrower is not explicitly stated in the provided passages. Yeh information mere paas available documents mein nahi hai. Kripya apne compliance officer se poochein.\n\n[Source: Ucb Prudential Norms On Capital Adequacy 2025, Page 16]",
+      "sources": [
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 87,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_85"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 43,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_42"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 28,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_27"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 34,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_33"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 16,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_15"
+        }
+      ],
+      "latency_ms": 16977,
+      "timings": {
+        "retrieval_ms": 850,
+        "llm_first_token_ms": 8578,
+        "llm_total_ms": 16111,
+        "tokens_generated": 72,
+        "ms_per_token": 223.8,
+        "total_ms": 16962
+      },
+      "scores": {
+        "type": "answerable",
+        "doc_match": false,
+        "page_in_range": false,
+        "keyword_hits": 0,
+        "keyword_total": 2
+      }
+    },
+    {
+      "id": "CF003",
+      "query": "EMI default hone par penalty kya lagti hai?",
+      "expected_doc": "UCB Credit Facilities Directions 2025",
+      "category": "credit",
+      "difficulty": "easy",
+      "language": "hinglish",
+      "should_refuse": false,
+      "answer": "<think>\n\n</think>\n\nThe question is not related to the provided regulatory documents. Yeh information mere paas available documents mein nahi hai. Kripya apne compliance officer se poochein.\n\n[Source: None]",
+      "sources": [
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 85,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_83"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 2,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_1"
+        },
+        {
+          "doc_name": "Ucb Credit Facilities Directions 2025",
+          "page": 90,
+          "chunk_id": "ucb_credit_facilities_directions_2025_89"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 87,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_85"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 57,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_56"
+        }
+      ],
+      "latency_ms": 4689,
+      "timings": {
+        "retrieval_ms": 810,
+        "llm_first_token_ms": 433,
+        "llm_total_ms": 3867,
+        "tokens_generated": 41,
+        "ms_per_token": 94.3,
+        "total_ms": 4678
+      },
+      "scores": {
+        "type": "answerable",
+        "doc_match": false,
+        "page_in_range": null,
+        "keyword_hits": 0,
+        "keyword_total": 2
+      }
+    },
+    {
+      "id": "CF004",
+      "query": "Priority sector mein agriculture ka limit kya hai UCB ke liye?",
+      "expected_doc": "UCB Credit Facilities Directions 2025",
+      "category": "credit",
+      "difficulty": "medium",
+      "language": "hinglish",
+      "should_refuse": false,
+      "answer": "<think>\n\n</think>\n\nUBC ke liye Priority sector mein agriculture ka limit 15% hai. [Source: Ucb Prudential Norms On Capital Adequacy 2025, Page 86]",
+      "sources": [
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 87,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_85"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 7,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_6"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 43,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_42"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 28,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_27"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 86,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_84"
+        }
+      ],
+      "latency_ms": 5531,
+      "timings": {
+        "retrieval_ms": 933,
+        "llm_first_token_ms": 382,
+        "llm_total_ms": 4555,
+        "tokens_generated": 43,
+        "ms_per_token": 105.9,
+        "total_ms": 5488
+      },
+      "scores": {
+        "type": "answerable",
+        "doc_match": false,
+        "page_in_range": null,
+        "keyword_hits": 1,
+        "keyword_total": 2
+      }
+    },
+    {
+      "id": "CF005",
+      "query": "Unsecured loan ki limit kya hai cooperative bank mein?",
+      "expected_doc": "UCB Credit Facilities Directions 2025",
+      "category": "credit",
+      "difficulty": "medium",
+      "language": "hinglish",
+      "should_refuse": false,
+      "answer": "<think>\n\n</think>\n\nUnsecured loan limits in cooperative banks are not explicitly mentioned in the provided passages. Yeh information mere paas available documents mein nahi hai. Kripya apne compliance officer se poochein.\n\n[Source: Ucb Prudential Norms On Capital Adequacy 2025, Page 69]",
+      "sources": [
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 87,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_85"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 4,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_3"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 85,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_83"
+        },
+        {
+          "doc_name": "Ucb Credit Facilities Directions 2025",
+          "page": 87,
+          "chunk_id": "ucb_credit_facilities_directions_2025_86"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 69,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_68"
+        }
+      ],
+      "latency_ms": 41492,
+      "timings": {
+        "retrieval_ms": 768,
+        "llm_first_token_ms": 23560,
+        "llm_total_ms": 40710,
+        "tokens_generated": 67,
+        "ms_per_token": 607.6,
+        "total_ms": 41479
+      },
+      "scores": {
+        "type": "answerable",
+        "doc_match": false,
+        "page_in_range": null,
+        "keyword_hits": 1,
+        "keyword_total": 1
+      }
+    },
+    {
+      "id": "CF006",
+      "query": "Can a UCB give a loan to its own director?",
+      "expected_doc": "UCB Credit Facilities Directions 2025",
+      "category": "credit",
+      "difficulty": "hard",
+      "language": "english",
+      "should_refuse": false,
+      "answer": "<think>\n\n</think>\n\nNo, a UCB cannot give a loan to its own director. The regulation prohibits UCBs from granting loans or advances to directors or other related parties to avoid conflicts of interest and ensure transparency.[Source: Ucb Credit Facilities Directions 2025, Page 87]",
+      "sources": [
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 87,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_85"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 28,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_27"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 80,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_78"
+        },
+        {
+          "doc_name": "Ucb Credit Facilities Directions 2025",
+          "page": 87,
+          "chunk_id": "ucb_credit_facilities_directions_2025_86"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 43,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_42"
+        }
+      ],
+      "latency_ms": 39636,
+      "timings": {
+        "retrieval_ms": 1487,
+        "llm_first_token_ms": 25332,
+        "llm_total_ms": 38135,
+        "tokens_generated": 59,
+        "ms_per_token": 646.4,
+        "total_ms": 39623
+      },
+      "scores": {
+        "type": "answerable",
+        "doc_match": false,
+        "page_in_range": null,
+        "keyword_hits": 2,
+        "keyword_total": 2
+      }
+    },
+    {
+      "id": "CF007",
+      "query": "Gold loan ke liye LTV ratio kya hai?",
+      "expected_doc": "UCB Credit Facilities Directions 2025",
+      "category": "credit",
+      "difficulty": "easy",
+      "language": "hinglish",
+      "should_refuse": false,
+      "answer": "TIMEOUT",
+      "sources": [],
+      "latency_ms": 60086,
+      "timings": {},
+      "scores": {
+        "type": "answerable",
+        "doc_match": false,
+        "page_in_range": null,
+        "keyword_hits": 0,
+        "keyword_total": 2
+      }
+    },
+    {
+      "id": "CF008",
+      "query": "Real estate sector mein UCB ki exposure limit kya hai?",
+      "expected_doc": "UCB Credit Facilities Directions 2025",
+      "category": "credit",
+      "difficulty": "hard",
+      "language": "hinglish",
+      "should_refuse": false,
+      "answer": "<think>\n\n</think>\n\nThe exposure limit for the real estate sector for UCB is not explicitly mentioned in the provided passages. Yeh information mere paas available documents mein nahi hai. Kripya apne compliance officer se poochein.\n\n[Source: Ucb Prudential Norms On Capital Adequacy 2025, Page 86]",
+      "sources": [
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 87,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_85"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 43,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_42"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 7,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_6"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 28,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_27"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 86,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_84"
+        }
+      ],
+      "latency_ms": 37342,
+      "timings": {
+        "retrieval_ms": 3924,
+        "llm_first_token_ms": 20805,
+        "llm_total_ms": 33377,
+        "tokens_generated": 71,
+        "ms_per_token": 470.1,
+        "total_ms": 37302
+      },
+      "scores": {
+        "type": "answerable",
+        "doc_match": false,
+        "page_in_range": null,
+        "keyword_hits": 2,
+        "keyword_total": 2
+      }
+    },
+    {
+      "id": "CF009",
+      "query": "UCB group borrower limit kya hoti hai?",
+      "expected_doc": "UCB Credit Facilities Directions 2025",
+      "category": "credit",
+      "difficulty": "hard",
+      "language": "hinglish",
+      "should_refuse": false,
+      "answer": "<think>\n\n</think>\n\nThe UCB group borrower limit is not explicitly mentioned in the provided passages. Yeh information mere paas available documents mein nahi hai. Kripya apne compliance officer se poochein.\n\n[Source: Ucb Prudential Norms On Capital Adequacy 2025, Page 85]",
+      "sources": [
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 87,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_85"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 43,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_42"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 86,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_84"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 28,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_27"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 85,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_83"
+        }
+      ],
+      "latency_ms": 30366,
+      "timings": {
+        "retrieval_ms": 3576,
+        "llm_first_token_ms": 11908,
+        "llm_total_ms": 26778,
+        "tokens_generated": 66,
+        "ms_per_token": 405.7,
+        "total_ms": 30355
+      },
+      "scores": {
+        "type": "answerable",
+        "doc_match": false,
+        "page_in_range": null,
+        "keyword_hits": 2,
+        "keyword_total": 2
+      }
+    },
+    {
+      "id": "CF010",
+      "query": "Loan review karne ka minimum frequency kya hai?",
+      "expected_doc": "UCB Credit Facilities Directions 2025",
+      "category": "credit",
+      "difficulty": "medium",
+      "language": "hinglish",
+      "should_refuse": false,
+      "answer": "<think>\n\n</think>\n\nThe minimum frequency for loan review is not explicitly stated in the provided passages. Yeh information mere paas available documents mein nahi hai. Kripya apne compliance officer se poochein.\n\n[Source: Ucb Prudential Norms On Capital Adequacy 2025, Page 62]",
+      "sources": [
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 87,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_85"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 85,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_83"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 84,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_82"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 78,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_76"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 62,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_61"
+        }
+      ],
+      "latency_ms": 32925,
+      "timings": {
+        "retrieval_ms": 4360,
+        "llm_first_token_ms": 18606,
+        "llm_total_ms": 28498,
+        "tokens_generated": 66,
+        "ms_per_token": 431.8,
+        "total_ms": 32859
+      },
+      "scores": {
+        "type": "answerable",
+        "doc_match": false,
+        "page_in_range": null,
+        "keyword_hits": 1,
+        "keyword_total": 2
+      }
+    },
+    {
+      "id": "CF011",
+      "query": "Housing loan ke liye kya limit hai UCB mein?",
+      "expected_doc": "UCB Credit Facilities Directions 2025",
+      "category": "credit",
+      "difficulty": "easy",
+      "language": "hinglish",
+      "should_refuse": false,
+      "answer": "<think>\n\n</think>\n\nUBC में होम लोन के लिए नियमों में निश्चित लिमिट नहीं दी गई है। इसके बजाय, UCB के CRAR (Capital to Risk-weighted Assets Ratio) नियमों के अनुसार उनकी कैपिटल राउंड अपेक्षित होती है। यदि UCB के CRAR 9% या उससे अधिक होता है, तो उनके लिए नियमित लिमिट निर्धारित होते हैं।\n\n[Source: Ucb Prudential Norms On Capital Adequacy 2025, Page 7]",
+      "sources": [
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 87,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_85"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 43,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_42"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 28,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_27"
+        },
+        {
+          "doc_name": "Ucb Credit Facilities Directions 2025",
+          "page": 87,
+          "chunk_id": "ucb_credit_facilities_directions_2025_86"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 7,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_6"
+        }
+      ],
+      "latency_ms": 58597,
+      "timings": {
+        "retrieval_ms": 3372,
+        "llm_first_token_ms": 33961,
+        "llm_total_ms": 55211,
+        "tokens_generated": 181,
+        "ms_per_token": 305.0,
+        "total_ms": 58583
+      },
+      "scores": {
+        "type": "answerable",
+        "doc_match": false,
+        "page_in_range": null,
+        "keyword_hits": 0,
+        "keyword_total": 2
+      }
+    },
+    {
+      "id": "CF012",
+      "query": "UCB vehicle loan pe kya restrictions hain?",
+      "expected_doc": "UCB Credit Facilities Directions 2025",
+      "category": "credit",
+      "difficulty": "medium",
+      "language": "hinglish",
+      "should_refuse": false,
+      "answer": "<think>\n\n</think>\n\nThe UCB (Udyam Capital Bank) has specific restrictions on vehicle loans, as outlined in the UCB Prudential Norms On Capital Adequacy 2025. These restrictions include:\n\n1. A UCB shall not grant any loan or advance to any person for purchasing its LTSB or LTSB of other banks.  \n2. A UCB shall neither invest in LTSB issued by other banks nor it shall grant advances against the secu",
+      "sources": [
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 87,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_85"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 28,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_27"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 7,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_6"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 16,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_15"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 22,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_21"
+        }
+      ],
+      "latency_ms": 42722,
+      "timings": {
+        "retrieval_ms": 825,
+        "llm_first_token_ms": 17192,
+        "llm_total_ms": 41877,
+        "tokens_generated": 161,
+        "ms_per_token": 260.1,
+        "total_ms": 42703
+      },
+      "scores": {
+        "type": "answerable",
+        "doc_match": false,
+        "page_in_range": null,
+        "keyword_hits": 1,
+        "keyword_total": 1
+      }
+    },
+    {
+      "id": "CF013",
+      "query": "What is the maximum tenure for a UCB personal loan?",
+      "expected_doc": "UCB Credit Facilities Directions 2025",
+      "category": "credit",
+      "difficulty": "medium",
+      "language": "english",
+      "should_refuse": false,
+      "answer": "<think>\n\n</think>\n\nThe question is not addressed in the provided passages. Yeh information mere paas available documents mein nahi hai. Kripya apne compliance officer se poochein.\n\n[Source: Ucb Prudential Norms On Capital Adequacy 2025, Page 28]",
+      "sources": [
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 87,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_85"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 43,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_42"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 27,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_26"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 24,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_23"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 28,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_27"
+        }
+      ],
+      "latency_ms": 27066,
+      "timings": {
+        "retrieval_ms": 1585,
+        "llm_first_token_ms": 20062,
+        "llm_total_ms": 25465,
+        "tokens_generated": 61,
+        "ms_per_token": 417.5,
+        "total_ms": 27050
+      },
+      "scores": {
+        "type": "answerable",
+        "doc_match": false,
+        "page_in_range": null,
+        "keyword_hits": 0,
+        "keyword_total": 2
+      }
+    },
+    {
+      "id": "CF014",
+      "query": "क्या शहरी सहकारी बैंक मांग ऋण दे सकते हैं?",
+      "expected_doc": "UCB Credit Facilities Directions 2025",
+      "category": "credit",
+      "difficulty": "hard",
+      "language": "hindi",
+      "should_refuse": false,
+      "answer": "<think>\n\n</think>\n\nNo, urban co-operative banks (UCBs) are not permitted to offer loans. The Reserve Bank of India (RBI) has specified that UCBs are restricted to providing certain types of services, such as accepting deposits, issuing loans, and other financial services as defined in the Prudential Norms on Capital Adequacy 2025. The directions also emphasize that UCBs must adhere to specific cap",
+      "sources": [
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 4,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_3"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 80,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_78"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 78,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_76"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 3,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_2"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 87,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_85"
+        }
+      ],
+      "latency_ms": 33515,
+      "timings": {
+        "retrieval_ms": 802,
+        "llm_first_token_ms": 18065,
+        "llm_total_ms": 32694,
+        "tokens_generated": 119,
+        "ms_per_token": 274.7,
+        "total_ms": 33497
+      },
+      "scores": {
+        "type": "answerable",
+        "doc_match": false,
+        "page_in_range": null,
+        "keyword_hits": 0,
+        "keyword_total": 0
+      }
+    },
+    {
+      "id": "CF015",
+      "query": "Margin requirements for loans against shares kya hai UCB mein?",
+      "expected_doc": "UCB Credit Facilities Directions 2025",
+      "category": "credit",
+      "difficulty": "hard",
+      "language": "english",
+      "should_refuse": false,
+      "answer": "<think>\n\n</think>\n\nUBC mein loans against shares are subject to margin requirements as per RBI guidelines. According to the Ucb Prudential Norms On Capital Adequacy 2025, Page 27, LTSB (Loan to Share Purchase Commitment) shall be fully paid-up, unsecured, and free of any restrictive clauses. Additionally, a UCB shall also comply with the terms and conditions stipulated by other regulatory authorit",
+      "sources": [
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 87,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_85"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 43,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_42"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 7,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_6"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 28,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_27"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 27,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_26"
+        }
+      ],
+      "latency_ms": 38656,
+      "timings": {
+        "retrieval_ms": 1074,
+        "llm_first_token_ms": 18775,
+        "llm_total_ms": 37568,
+        "tokens_generated": 140,
+        "ms_per_token": 268.3,
+        "total_ms": 38644
+      },
+      "scores": {
+        "type": "answerable",
+        "doc_match": false,
+        "page_in_range": null,
+        "keyword_hits": 2,
+        "keyword_total": 2
+      }
+    },
+    {
+      "id": "CF016",
+      "query": "UCB agricultural loan ke liye koi special provision hai kya?",
+      "expected_doc": "UCB Credit Facilities Directions 2025",
+      "category": "credit",
+      "difficulty": "medium",
+      "language": "hinglish",
+      "should_refuse": false,
+      "answer": "<think>\n\n</think>\n\nNo special provision is mentioned for UCB agricultural loans in the provided passages.  \n\n[Source: Ucb Prudential Norms On Capital Adequacy 2025, Page 20]",
+      "sources": [
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 87,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_85"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 34,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_33"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 43,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_42"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 28,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_27"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 20,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_19"
+        }
+      ],
+      "latency_ms": 25255,
+      "timings": {
+        "retrieval_ms": 916,
+        "llm_first_token_ms": 19600,
+        "llm_total_ms": 24316,
+        "tokens_generated": 42,
+        "ms_per_token": 579.0,
+        "total_ms": 25233
+      },
+      "scores": {
+        "type": "answerable",
+        "doc_match": false,
+        "page_in_range": null,
+        "keyword_hits": 2,
+        "keyword_total": 2
+      }
+    },
+    {
+      "id": "CF017",
+      "query": "Is there a restriction on lending to non-members in UCB?",
+      "expected_doc": "UCB Credit Facilities Directions 2025",
+      "category": "credit",
+      "difficulty": "hard",
+      "language": "english",
+      "should_refuse": false,
+      "answer": "<think>\n\n</think>\n\nThere is no restriction on lending to non-members in UCB as per the provided passages. The passages do not mention any restrictions on lending to non-members.Source: [1] Ucb Prudential Norms On Capital Adequacy 2025, Page 28",
+      "sources": [
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 28,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_27"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 87,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_85"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 43,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_42"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 25,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_24"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 35,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_34"
+        }
+      ],
+      "latency_ms": 36918,
+      "timings": {
+        "retrieval_ms": 937,
+        "llm_first_token_ms": 27232,
+        "llm_total_ms": 35969,
+        "tokens_generated": 58,
+        "ms_per_token": 620.2,
+        "total_ms": 36907
+      },
+      "scores": {
+        "type": "answerable",
+        "doc_match": false,
+        "page_in_range": null,
+        "keyword_hits": 2,
+        "keyword_total": 2
+      }
+    },
+    {
+      "id": "CF018",
+      "query": "UCB mein overdraft facility ki limit kya hai?",
+      "expected_doc": "UCB Credit Facilities Directions 2025",
+      "category": "credit",
+      "difficulty": "medium",
+      "language": "hinglish",
+      "should_refuse": false,
+      "answer": "<think>\n\n</think>\n\nYeh information mere paas available documents mein nahi hai. Kripya apne compliance officer se poochein.\n\n[Source: Ucb Prudential Norms On Capital Adequacy 2025, Page 43]",
+      "sources": [
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 87,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_85"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 28,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_27"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 7,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_6"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 20,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_19"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 43,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_42"
+        }
+      ],
+      "latency_ms": 20402,
+      "timings": {
+        "retrieval_ms": 933,
+        "llm_first_token_ms": 12349,
+        "llm_total_ms": 19440,
+        "tokens_generated": 51,
+        "ms_per_token": 381.2,
+        "total_ms": 20374
+      },
+      "scores": {
+        "type": "answerable",
+        "doc_match": false,
+        "page_in_range": null,
+        "keyword_hits": 0,
+        "keyword_total": 1
+      }
+    },
+    {
+      "id": "CF019",
+      "query": "Pledge of gold ornaments ke liye UCB ke kya norms hain?",
+      "expected_doc": "UCB Credit Facilities Directions 2025",
+      "category": "credit",
+      "difficulty": "easy",
+      "language": "hinglish",
+      "should_refuse": false,
+      "answer": "<think>\n\n</think>\n\nUBC ke pledge of gold ornaments ke liye नियम निर्धारित नहीं किए गए हैं। यह अधिकतर उच्च वित्तीय नियमों में नहीं दिया गया है। यदि आपके प्रश्न में अधिकतम अनुमान लगाने की आवश्यकता है, तो आपके प्रश्न के अनुसार यह नियम निर्धारित नहीं किया गया है।\n\nYeh information mere paas available documents mein nahi hai. Kripya apne compliance officer se poochein. [Source: Ucb Prudential Norms On C",
+      "sources": [
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 87,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_85"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 28,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_27"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 86,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_84"
+        },
+        {
+          "doc_name": "Ucb Credit Facilities Directions 2025",
+          "page": 94,
+          "chunk_id": "ucb_credit_facilities_directions_2025_93"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 47,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_46"
+        }
+      ],
+      "latency_ms": 51074,
+      "timings": {
+        "retrieval_ms": 870,
+        "llm_first_token_ms": 13904,
+        "llm_total_ms": 50180,
+        "tokens_generated": 196,
+        "ms_per_token": 256.0,
+        "total_ms": 51051
+      },
+      "scores": {
+        "type": "answerable",
+        "doc_match": false,
+        "page_in_range": null,
+        "keyword_hits": 2,
+        "keyword_total": 2
+      }
+    },
+    {
+      "id": "CF020",
+      "query": "Kya UCB apne members ko guarantee de sakta hai?",
+      "expected_doc": "UCB Credit Facilities Directions 2025",
+      "category": "credit",
+      "difficulty": "hard",
+      "language": "hinglish",
+      "should_refuse": false,
+      "answer": "<think>\n\n</think>\n\nNo, UCB is not permitted to guarantee any loans or advances to its members. The passage explicitly states that a UCB shall neither invest in LTSB issued by other banks nor grant advances against the security of LTSB issued by them or other banks.[Source: Ucb Prudential Norms On Capital Adequacy 2025, Page 24]",
+      "sources": [
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 87,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_85"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 7,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_6"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 28,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_27"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 24,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_23"
+        },
+        {
+          "doc_name": "Ucb Prudential Norms On Capital Adequacy 2025",
+          "page": 43,
+          "chunk_id": "ucb_prudential_norms_on_capital_adequacy_2025_42"
+        }
+      ],
+      "latency_ms": 21958,
+      "timings": {
+        "retrieval_ms": 1117,
+        "llm_first_token_ms": 14176,
+        "llm_total_ms": 20821,
+        "tokens_generated": 77,
+        "ms_per_token": 270.4,
+        "total_ms": 21939
+      },
+      "scores": {
+        "type": "answerable",
+        "doc_match": false,
+        "page_in_range": null,
+        "keyword_hits": 1,
+        "keyword_total": 1
+      }
+    }
+  ]
+}
